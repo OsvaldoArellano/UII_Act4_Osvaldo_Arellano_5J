@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehículos de la Empresa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1 {
+            color: #0056b3;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background-color: #e9ecef;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #007bff;
+        }
+        li strong {
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Nuestros Vehículos de Taller Mecanico Osvaldo Arellano</h1>
+        <ul>
+            {% for vehiculo in vehiculos %}
+                <li>
+                    <strong>Marca:</strong> {{ vehiculo.marca }}<br>
+                    <strong>Modelo:</strong> {{ vehiculo.modelo }}<br>
+                    <strong>Año:</strong> {{ vehiculo.año }}
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
